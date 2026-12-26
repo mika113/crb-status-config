@@ -13,11 +13,11 @@
     "checking": true,
     "goals": true,
     "index": true,
-    "modal": true,
+    "modal": false,
     "profileCheck": true,
     "result": true,
     "tabsIndex": true,
-    "tabsExplore": true
+    "tabsExplore": false
   },
 
   "features": {
