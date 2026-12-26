@@ -1,20 +1,37 @@
+
 {
   "appVersion": "1.0.0",
-  "maintenanceMode": true,
+  "maintenanceMode": false,
+
   "announcement": {
     "enabled": true,
-    "message": "Welcome to CRB Status Checker!"
+    "message": "Welcome to CRB Status Checker & Clearance!"
   },
+
+  "screens": {
+    "home": true,
+    "crbStatus": true,
+    "creditScore": false,
+    "notifications": false,
+    "payment": false,
+    "transactionHistory": false,
+    "profile": true,
+    "settings": true,
+    "help": true
+  },
+
   "features": {
     "creditScore": true,
     "crbStatus": true,
     "notifications": true,
     "payments": true
   },
+
   "support": {
     "email": "support@example.com",
     "whatsapp": "254700000000"
   },
+
   "links": {
     "privacyPolicy": "https://example.com/privacy",
     "terms": "https://example.com/terms"
