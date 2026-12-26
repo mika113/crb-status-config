@@ -9,15 +9,15 @@
   },
 
   "screens": {
-    "home": true,
-    "crbStatus": true,
-    "creditScore": false,
-    "notifications": false,
-    "payment": false,
-    "transactionHistory": false,
-    "profile": true,
-    "settings": true,
-    "help": true
+    "auth": true,
+    "checking": true,
+    "goals": true,
+    "index": true,
+    "modal": true,
+    "profileCheck": true,
+    "result": true,
+    "tabsIndex": true,
+    "tabsExplore": true
   },
 
   "features": {
