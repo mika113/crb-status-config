@@ -14,7 +14,7 @@
     "goals": true,
     "index": true,
     "modal": false,
-    "profileCheck": false,
+    "profileCheck": true,
     "result": false,
     "tabsIndex": true,
     "tabsExplore": false
